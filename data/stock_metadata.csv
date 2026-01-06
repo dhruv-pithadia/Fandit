@@ -1,0 +1,41 @@
+Ticker,Sector,Region
+AAPL,Technology,US
+MSFT,Technology,US
+NVDA,Technology,US
+GOOGL,Technology,US
+JPM,Financials,US
+BAC,Financials,US
+GS,Financials,US
+C,Financials,US
+KO,Consumer Staples,US
+PG,Consumer Staples,US
+PEP,Consumer Staples,US
+WMT,Consumer Staples,US
+PFE,Healthcare,US
+JNJ,Healthcare,US
+MRK,Healthcare,US
+UNH,Healthcare,US
+TSLA,Automotive,US
+GM,Automotive,US
+F,Automotive,US
+CAT,Industrial,US
+TCS.NS,Technology,India
+INFY.NS,Technology,India
+WIPRO.NS,Technology,India
+TECHM.NS,Technology,India
+HDFCBANK.NS,Financials,India
+ICICIBANK.NS,Financials,India
+KOTAKBANK.NS,Financials,India
+AXISBANK.NS,Financials,India
+RELIANCE.NS,Energy,India
+ONGC.NS,Energy,India
+BPCL.NS,Energy,India
+TATAPOWER.NS,Energy,India
+ITC.NS,Consumer Staples,India
+HINDUNILVR.NS,Consumer Staples,India
+DABUR.NS,Consumer Staples,India
+NESTLEIND.NS,Consumer Staples,India
+TATAMOTORS.NS,Automotive,India
+M&M.NS,Automotive,India
+BAJAJ-AUTO.NS,Automotive,India
+EICHERMOT.NS,Automotive,India
